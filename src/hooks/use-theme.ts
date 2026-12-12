@@ -12,3 +12,7 @@ export function useTheme() {
 
   return Colors[theme];
 }
+
+export function useIsDark() {
+  return useColorScheme() === 'dark';
+}
